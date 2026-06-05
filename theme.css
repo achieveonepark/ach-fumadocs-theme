@@ -1,0 +1,102 @@
+/* ============================================================
+   Achieveone — Fumadocs 공통 테마
+   라이트: 차분한 슬레이트 / 다크(기본): 미드나잇 블루
+   Docusaurus 공통 테마(custom.css)의 디자인 언어를 Fumadocs로 이식.
+   global.css 에서 fumadocs-ui preset 다음에 import 한다.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap');
+
+:root {
+  --font-sans: 'Inter', 'Noto Sans KR', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Cascadia Code', 'JetBrains Mono', 'D2Coding', 'Fira Code',
+    'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, ui-monospace, monospace;
+}
+
+/* ── 라이트 (기본 팔레트) ─────────────────────────────── */
+:root {
+  --color-fd-primary: #2563eb;
+  --color-fd-ring: #2563eb;
+  --color-fd-background: #ffffff;
+  --color-fd-foreground: #1e293b;
+  --color-fd-muted: #f1f5f9;
+  --color-fd-muted-foreground: #475569;
+  --color-fd-card: #f8fafc;
+  --color-fd-card-foreground: #1e293b;
+  --color-fd-popover: #ffffff;
+  --color-fd-popover-foreground: #1e293b;
+  --color-fd-border: #e2e8f0;
+  --color-fd-accent: #eff4ff;
+  --color-fd-accent-foreground: #1d4ed8;
+  --color-fd-secondary: #f1f5f9;
+  --color-fd-secondary-foreground: #1e293b;
+}
+
+/* ── 다크 (미드나잇 블루) ─────────────────────────────── */
+.dark {
+  --color-fd-primary: #60a5fa;
+  --color-fd-ring: #60a5fa;
+  --color-fd-background: #0d1b2a;
+  --color-fd-foreground: #e2e8f0;
+  --color-fd-muted: #0f2d4a;
+  --color-fd-muted-foreground: #cbd5e1;
+  --color-fd-card: #0f2d4a;
+  --color-fd-card-foreground: #e2e8f0;
+  --color-fd-popover: #102438;
+  --color-fd-popover-foreground: #e2e8f0;
+  --color-fd-border: rgba(96, 165, 250, 0.18);
+  --color-fd-accent: rgba(96, 165, 250, 0.12);
+  --color-fd-accent-foreground: #bfdbfe;
+  --color-fd-secondary: #102438;
+  --color-fd-secondary-foreground: #e2e8f0;
+}
+
+/* ── 타이포그래피 미세 조정 ───────────────────────────── */
+#nd-docs-layout,
+.prose {
+  --fd-leading: 1.75;
+}
+
+.prose :where(h2):not(:where([class~='not-prose'] *)) {
+  margin-top: 2.6rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--color-fd-border);
+  letter-spacing: -0.01em;
+}
+
+.prose :where(h3):not(:where([class~='not-prose'] *)) {
+  margin-top: 2rem;
+  letter-spacing: -0.005em;
+}
+
+/* 인라인 code — 가벼운 칩 */
+.prose :where(code):not(:where([class~='not-prose'] *, pre code)) {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  font-variant-ligatures: none;
+  padding: 0.1rem 0.4rem;
+  border-radius: 5px;
+  background: var(--color-fd-muted);
+  color: var(--color-fd-accent-foreground);
+}
+
+.prose :where(code):not(:where([class~='not-prose'] *))::before,
+.prose :where(code):not(:where([class~='not-prose'] *))::after {
+  content: none;
+}
+
+/* 코드블록 폰트 통일 */
+.prose pre,
+.prose pre code,
+figure[data-rehype-pretty-code-figure] code {
+  font-family: var(--font-mono);
+  font-variant-ligatures: none;
+}
+
+/* 표 */
+.prose :where(table):not(:where([class~='not-prose'] *)) {
+  font-size: 0.94rem;
+}
+.prose :where(thead th):not(:where([class~='not-prose'] *)) {
+  background: var(--color-fd-muted);
+}

@@ -1,0 +1,29 @@
+{
+  "name": "ach-fumadocs-theme",
+  "version": "0.1.0",
+  "description": "Shared Fumadocs + Next.js theme for Achieveone Unity package docs",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.tsx",
+    "./theme.css": "./theme.css",
+    "./next": "./next-preset.mjs",
+    "./logo": "./src/logo.tsx"
+  },
+  "files": [
+    "src",
+    "theme.css",
+    "next-preset.mjs"
+  ],
+  "peerDependencies": {
+    "fumadocs-core": ">=15",
+    "fumadocs-ui": ">=15",
+    "next": ">=15",
+    "react": ">=19",
+    "react-dom": ">=19"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/achieveonepark/ach-fumadocs-theme"
+  }
+}
