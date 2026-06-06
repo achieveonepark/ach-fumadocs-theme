@@ -3,6 +3,7 @@ import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
 import { Logo } from './logo';
 
 export { Logo };
+export { i18n, i18nProvider } from './i18n';
 
 export interface AchDocsOptions {
   /** 사이트(패키지) 표시 이름. 예: "LiteDB" */
@@ -27,6 +28,8 @@ export function createBaseOptions(options: AchDocsOptions): BaseLayoutProps {
       transparentMode: 'top',
     },
     githubUrl: options.githubUrl,
+    // 언어 스위처 표시
+    i18n: true,
   };
 }
 
