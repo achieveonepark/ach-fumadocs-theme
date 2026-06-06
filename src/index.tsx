@@ -4,6 +4,7 @@ import { Logo } from './logo';
 
 export { Logo };
 export { i18n, i18nProvider } from './i18n';
+export { Badge, mdxComponents } from './mdx';
 
 export interface AchDocsOptions {
   /** 사이트(패키지) 표시 이름. 예: "LiteDB" */
